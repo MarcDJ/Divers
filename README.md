@@ -1,2 +1,2 @@
 # Divers
-Tous les peogrammes OpenSources
+Tous les programmes OpenSources
